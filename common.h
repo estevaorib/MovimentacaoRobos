@@ -71,6 +71,6 @@ Sentido sentidoOposto(Sentido s);
 /* funcoes basicas do registro.h */
 void iniciarLog(void);
 void encerrarLog(void);
-void logEvento(const char *fmt, ...);
+void logEvento(const char *fmt, ...); // protegido por mutex proprio
 
 #endif /* common_h */
