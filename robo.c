@@ -1,4 +1,6 @@
 #include "robo.h"
+#include "corredor.h"
+#include "registro.h"
 
 void criarRobo(Robo *robo, int id_robo, Corredor *corredor)
 {
@@ -75,7 +77,7 @@ void aguardarEntrada(Robo *robo){
 }
 
 void moverRobo(Robo *robo){
-    robo->estado = ROBO_ATRAVESSANDO;
+    robo->estado = ROBO_NO_CORREDOR;
     // tempo de travessia pelo corredor
     dormirMs(robo->travessia_ms);
 }
