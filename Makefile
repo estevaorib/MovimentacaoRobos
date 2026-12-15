@@ -1,5 +1,5 @@
 # make                       compila o binario ./corredor
-# make exeRobos [N=32]       roda com valgrind (regra exigida no enunciado)
+# make exeRobos [N=32]       roda com valgrind 
 # make helgrind              procura condicoes de corrida com o helgrind
 # make tsan                  compila com ThreadSanitizer e roda com 64 robos
 # make clean                 apaga os binarios
